@@ -1,0 +1,44 @@
+site_name: Sumudu Priyadarshika Galpayage - ePortfolio 
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - content.code.copy
+
+nav:
+  - Introduction: index.md
+
+  - Modules Completed:
+      - Overview: subjects/index.md
+      - Prerequisites:
+          - Prerequisites: subjects/Prerequisites/index.md
+          - Subject 1: subjects/Prerequisites/subject1/Geoinformatics.md
+          - Subject 2: subjects/Prerequisites/subject2/mooc.md
+          - Subject 3: subjects/Prerequisites/subject3/subject3.md
+          - Subject 4: subjects/Prerequisites/subject4/subject4.md
+          - Subject 5: subjects/Prerequisites/subject5/subject5.md
+          - Subject 6: subjects/Prerequisites/subject6/subject6.md
+      - Module 11 - Propedeutics and Electives:
+          - Module 11: subjects/module11/index.md
+          - Subject 1: subjects/module11/subject1/Orientation.md
+          - Subject 2: subjects/module11/subject2/scientificmethods.md
+          - Subject 3: subjects/module11/subject3/disastermgt.md
+          - Subject 4: subjects/module11/subject4/resourcerecycle.md
+          - Subject 5: subjects/module11/subject5/Esri1.md
+      - Module 12 - GIScience Theory and Research Methods: subjects/module12/module12.md
+      - Module 13 - Methods in Geoinformatics: subjects/module13/module13.md
+      - Module 14 - Spatial Analysis and Modelling: subjects/module14/module14.md
+      - Module 15 - Geo Application Development: subjects/module15/module15.md
+      - Module 16 - Spatial Data Infrastructures: subjects/module16/module16.md
+      - Module 17 - Interdisciplinary/Integrated/Interactive Project: subjects/module17/module17.md
+
+  - Presentations: projects/presentations/presentations.md
+  - Assignments: projects/assignments/assignments.md
+  - Projects: projects/projects/projects.md
+  - Internship: projects/internship/internship.md
+  - Master Thesis: projects/thesis/thesis.md
+  - Publications: projects/publications/publications.md
