@@ -35,4 +35,4 @@ I enjoy working with spatial data, satellite imagery, and maps to understand env
 
 - Email: [sumudu.priya81@gmail.com]
 - LinkedIn: [www.linkedin.com/in/sumudu-priyadarshika]
-- GitHub: [https://sumudu.galpaya.github.io/eportfolio]
+- GitHub: [https://sumudu.galpaya.github.io/ePortfolio]
