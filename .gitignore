@@ -1,4 +1,8 @@
 site/
 venv/
 .venv/
-__pycache__/
+__pycache__/site/
+/404.html
+/index.html
+/search/
+/sitemap.xml.gz
